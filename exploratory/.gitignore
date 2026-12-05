@@ -10,7 +10,6 @@
 /reference_results/score_decomposition.csv
 /reference_v2/split_manifest.csv
 /docs/internal/
-
 # Local runtime, archives, credentials and editor files
 .venv/
 venv/
