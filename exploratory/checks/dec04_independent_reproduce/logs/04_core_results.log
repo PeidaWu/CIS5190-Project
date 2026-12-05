@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "prediction_rows": 20486,
+  "examples": 24,
+  "all_eight_accuracy_rows_recomputed": true,
+  "all_four_paired_drops_recomputed": true,
+  "confusion_and_bias_recomputed": true,
+  "case_selection_verified": true,
+  "v2_comparisons": {
+    "accuracy.csv": "exact_dataframe_match",
+    "paired_drops.csv": "exact_dataframe_match",
+    "eda.csv": "exact_dataframe_match",
+    "matching.csv": "exact_dataframe_match",
+    "matching_repeats.csv": "exact_dataframe_match",
+    "split_manifest.csv": "exact_dataframe_match"
+  },
+  "note": "CSV values and split membership match v2; plots and input packaging intentionally changed."
+}

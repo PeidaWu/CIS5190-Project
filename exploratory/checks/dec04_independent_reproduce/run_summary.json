@@ -1,0 +1,63 @@
+{
+  "mode": "reproduce",
+  "started_utc": "2026-12-04T17:33:18.741530+00:00",
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "thread_limits": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "status": "PASS",
+  "steps": [
+    {
+      "step": "01_tests",
+      "exit_code": 0,
+      "seconds": 2.74,
+      "log": "logs/01_tests.log"
+    },
+    {
+      "step": "02_analysis",
+      "exit_code": 0,
+      "seconds": 18.08,
+      "log": "logs/02_analysis.log"
+    },
+    {
+      "step": "03_manifest",
+      "exit_code": 0,
+      "seconds": 6.65,
+      "log": "logs/03_manifest.log"
+    },
+    {
+      "step": "04_core_results",
+      "exit_code": 0,
+      "seconds": 1.36,
+      "log": "logs/04_core_results.log"
+    },
+    {
+      "step": "05_explain_shift",
+      "exit_code": 0,
+      "seconds": 8.16,
+      "log": "logs/05_explain_shift.log"
+    },
+    {
+      "step": "06_explanation_check",
+      "exit_code": 0,
+      "seconds": 1.68,
+      "log": "logs/06_explanation_check.log"
+    },
+    {
+      "step": "07_overview_figure",
+      "exit_code": 0,
+      "seconds": 1.96,
+      "log": "logs/07_overview_figure.log"
+    }
+  ],
+  "finished_utc": "2026-12-04T17:33:59.369106+00:00"
+}

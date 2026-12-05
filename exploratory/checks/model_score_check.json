@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "diagnostic_type": "post_hoc_fixed_probe",
+  "n_train": 81942,
+  "n_test": 20486,
+  "n_features": 50546,
+  "max_score_reproduction_error": 1.7763568394002505e-15,
+  "max_decomposition_residual": 3.941291737419306e-15,
+  "function_word_group": [
+    "a",
+    "an",
+    "and",
+    "as",
+    "at",
+    "by",
+    "for",
+    "from",
+    "in",
+    "of",
+    "on",
+    "the",
+    "to",
+    "with"
+  ],
+  "scope": "Exact additive accounting for this fitted LR model. No causal attribution, threshold tuning, new holdout, or final-SVM claim."
+}

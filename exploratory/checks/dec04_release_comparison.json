@@ -1,0 +1,43 @@
+{
+  "original_input_manifest_verified": 70,
+  "runner_verify": "PASS",
+  "runner_reproduce": "PASS",
+  "same_predictions_and_non_score_columns": true,
+  "max_score_difference": 1.808331262509455e-12,
+  "max_absolute_score_differences": {
+    "length_slug_to_slug_score_nbc": 6.661338147750939e-16,
+    "length_slug_to_title_score_nbc": 6.661338147750939e-16,
+    "length_title_to_slug_score_nbc": 8.881784197001252e-16,
+    "length_title_to_title_score_nbc": 6.661338147750939e-16,
+    "tfidf_slug_to_slug_score_nbc": 3.161915174132446e-13,
+    "tfidf_slug_to_title_score_nbc": 3.2029934260435766e-13,
+    "tfidf_title_to_slug_score_nbc": 1.808331262509455e-12,
+    "tfidf_title_to_title_score_nbc": 1.6919798895287386e-12
+  },
+  "comparison_tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-12
+  },
+  "tables_within_original_tolerance": [
+    "accuracy.csv",
+    "case_feature_contributions.csv",
+    "case_feature_sums.csv",
+    "confusion_counts.csv",
+    "eda.csv",
+    "error_case_examples.csv",
+    "error_transitions.csv",
+    "feature_contributions.csv.gz",
+    "length_distributions.csv",
+    "matching.csv",
+    "matching_repeats.csv",
+    "paired_drops.csv",
+    "prediction_bias.csv",
+    "ranking_metrics.csv",
+    "score_decomposition.csv",
+    "score_shift_summary.csv",
+    "split_manifest.csv",
+    "top_feature_contributions.csv"
+  ],
+  "table_exception": "paired_predictions.csv: some headline-trained continuous scores differ at about 1e-12; all labels, all other columns and all aggregate results unchanged. The runner passed; no tolerance was changed in the original checks.",
+  "environment": "Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, SciPy 1.17.0, Matplotlib 3.10.8; original reference was Python 3.12.14 / SciPy 1.18.1 on Windows. Mac clean-environment test not performed."
+}

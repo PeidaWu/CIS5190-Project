@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "manifest_rows": 102428,
+  "host_labels_consistent": true,
+  "ordinary_listing_articles_only": true,
+  "train": {
+    "foxnews": 40971,
+    "nbcnews": 40971
+  },
+  "test": {
+    "foxnews": 10243,
+    "nbcnews": 10243
+  },
+  "exact_cross_split_text_overlap": 0,
+  "exact_matching_n": 7158,
+  "matching_repeats": 600,
+  "exact_length_only_all_draws_accuracy": 0.5,
+  "summary_arithmetic_consistent": true
+}

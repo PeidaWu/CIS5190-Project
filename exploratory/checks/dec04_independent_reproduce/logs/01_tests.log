@@ -1,0 +1,10 @@
+test_added_removed_and_shared_features (test_explanation.ExactScoreAccounting.test_added_removed_and_shared_features) ... ok
+test_all_features_shared_can_still_change_score (test_explanation.ExactScoreAccounting.test_all_features_shared_can_still_change_score) ... ok
+test_ambiguous_zip_is_rejected (test_inputs.StarterInputs.test_ambiguous_zip_is_rejected) ... ok
+test_csv_and_zip_layouts_are_equivalent (test_inputs.StarterInputs.test_csv_and_zip_layouts_are_equivalent) ... ok
+test_missing_url_column_is_rejected (test_inputs.StarterInputs.test_missing_url_column_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.061s
+
+OK

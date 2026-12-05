@@ -1,0 +1,9 @@
+source,transition,n,fraction
+foxnews,both_correct,8300,0.8103094796446354
+foxnews,slug_correct_title_wrong,81,0.007907839500146441
+foxnews,slug_wrong_title_correct,1342,0.13101630381724105
+foxnews,both_wrong,520,0.05076637703797716
+nbcnews,both_correct,2510,0.24504539685638974
+nbcnews,slug_correct_title_wrong,6485,0.6331152982524652
+nbcnews,slug_wrong_title_correct,58,0.005662403592697452
+nbcnews,both_wrong,1190,0.11617690129844772

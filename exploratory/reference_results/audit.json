@@ -1,0 +1,54 @@
+{
+  "raw": {
+    "nbcnews": 56105,
+    "foxnews": 53262
+  },
+  "missing": {
+    "url": 0,
+    "source": 0,
+    "format": 0,
+    "page_title": 0,
+    "title_source": 0,
+    "slug_text": 0,
+    "discovered_from": 0,
+    "fetched_utc": 0,
+    "html_sha256": 0,
+    "official_slug": 0
+  },
+  "duplicate_urls": 0,
+  "official_train_n": 4800,
+  "official_exact_url_overlap_rows": 1782,
+  "official_slug_overlap_rows": 1839,
+  "provided_slug_matches_official": 109367,
+  "ordinary_articles": {
+    "foxnews": 53134,
+    "nbcnews": 51286
+  },
+  "nonempty": {
+    "foxnews": 53134,
+    "nbcnews": 51286
+  },
+  "deduplicated": {
+    "foxnews": 53047,
+    "nbcnews": 51214
+  },
+  "train": {
+    "foxnews": 40971,
+    "nbcnews": 40971
+  },
+  "test": {
+    "foxnews": 10243,
+    "nbcnews": 10243
+  },
+  "exact_train_test_text_overlap": 0,
+  "seed": 519026,
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "input_sha256": {
+    "news_headline_crawlers.zip": "24481176bd40b1ce99811c19cea7731479378ce0f7ada377de736046bcff4f4c",
+    "url_train.csv": "e2ca652689a6dc5cafeab28ce05a315953530e0b9d0164796a6d5ff34529667a"
+  }
+}

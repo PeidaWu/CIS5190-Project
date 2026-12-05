@@ -1,0 +1,93 @@
+{
+  "platform": "macOS ARM64",
+  "source": "Metadata extracted from the student's local run_summary.json files",
+  "runs": {
+    "verify": {
+      "mode": "verify",
+      "status": "PASS",
+      "python": "3.12.3",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.18.1",
+        "matplotlib": "3.10.8"
+      },
+      "thread_limits": {
+        "OMP_NUM_THREADS": "2",
+        "OPENBLAS_NUM_THREADS": "2",
+        "MKL_NUM_THREADS": "2"
+      },
+      "started_utc": "2026-12-05T18:01:29.606119+00:00",
+      "finished_utc": "2026-12-05T18:02:01.817079+00:00",
+      "steps": [
+        {
+          "step": "01_tests",
+          "exit_code": 0
+        },
+        {
+          "step": "03_manifest",
+          "exit_code": 0
+        },
+        {
+          "step": "04_core_results",
+          "exit_code": 0
+        },
+        {
+          "step": "06_explanation_check",
+          "exit_code": 0
+        }
+      ]
+    },
+    "reproduce": {
+      "mode": "reproduce",
+      "status": "PASS",
+      "python": "3.12.3",
+      "packages": {
+        "numpy": "2.3.5",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.18.1",
+        "matplotlib": "3.10.8"
+      },
+      "thread_limits": {
+        "OMP_NUM_THREADS": "2",
+        "OPENBLAS_NUM_THREADS": "2",
+        "MKL_NUM_THREADS": "2"
+      },
+      "started_utc": "2026-12-05T18:03:07.465642+00:00",
+      "finished_utc": "2026-12-05T18:03:32.542438+00:00",
+      "steps": [
+        {
+          "step": "01_tests",
+          "exit_code": 0
+        },
+        {
+          "step": "02_analysis",
+          "exit_code": 0
+        },
+        {
+          "step": "03_manifest",
+          "exit_code": 0
+        },
+        {
+          "step": "04_core_results",
+          "exit_code": 0
+        },
+        {
+          "step": "05_explain_shift",
+          "exit_code": 0
+        },
+        {
+          "step": "06_explanation_check",
+          "exit_code": 0
+        },
+        {
+          "step": "07_overview_figure",
+          "exit_code": 0
+        }
+      ]
+    }
+  },
+  "scope": "Core runner only; separate supplementary audit not rerun on macOS."
+}

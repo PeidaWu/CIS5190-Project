@@ -1,0 +1,42 @@
+{
+  "inputs/news_headline_crawlers.zip": {
+    "bytes": 11827503,
+    "sha256": "24481176bd40b1ce99811c19cea7731479378ce0f7ada377de736046bcff4f4c"
+  },
+  "inputs/url_train.csv": {
+    "bytes": 500939,
+    "sha256": "e2ca652689a6dc5cafeab28ce05a315953530e0b9d0164796a6d5ff34529667a"
+  },
+  "reference_results/paired_predictions.csv": {
+    "bytes": 11491971,
+    "sha256": "19b7546f49dbaa1299976503a4413181ba036f7cc91cad38aa640e1cffe2437c"
+  },
+  "reference_results/split_manifest.csv": {
+    "bytes": 8173783,
+    "sha256": "d677f5140be00b8cc24ae09310637ddda9da913986505686e60b4e5dc656188f"
+  },
+  "reference_results/error_case_examples.csv": {
+    "bytes": 9944,
+    "sha256": "685591b88125169d176f1e727eb8bb4289110e41b5dd5afb2c650f01628874ae"
+  },
+  "reference_results/case_feature_contributions.csv": {
+    "bytes": 42332,
+    "sha256": "66e881c0371bc8b21e827c353b52196bf93c03f86be3d480fb0c7109e0c7f36a"
+  },
+  "reference_results/case_feature_sums.csv": {
+    "bytes": 2591,
+    "sha256": "e1ba16f7fa922f9d4d3e74e91a1676697eec18d9a98817ee0f0aaf57b5c6c99b"
+  },
+  "reference_results/feature_contributions.csv.gz": {
+    "bytes": 3034337,
+    "sha256": "ea11f0d9b9db80268375bfe43667f39c42954bc3f2ab92f1c058d08fa5574b68"
+  },
+  "reference_results/score_decomposition.csv": {
+    "bytes": 3741177,
+    "sha256": "8936de40c9e899cc6d915aee13194f27ccff86bfa2c5f36cee3ddf667868c9de"
+  },
+  "reference_v2/split_manifest.csv": {
+    "bytes": 8071354,
+    "sha256": "8086e68b9b00fcbcd3db39f4956b0e144362bd6ca3af366e70216225d2f059be"
+  }
+}

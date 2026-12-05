@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "accuracy_intervals_recomputed": 8,
+  "paired_accuracy_drop_intervals_recomputed": 4,
+  "auc_bootstrap_reps": 3000,
+  "auc_seed": 519027,
+  "scope": "Post-hoc frozen-model diagnostics; no fitting or new holdout. Intervals omit training variability and story dependence. Reordered-text screen is not a general near-duplicate or event-level audit."
+}
