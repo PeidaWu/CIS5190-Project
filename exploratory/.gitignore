@@ -1,0 +1,33 @@
+# Local data and row-level records; do not publish without permission.
+/inputs/*
+!/inputs/README.md
+/reference_results/paired_predictions.csv
+/reference_results/split_manifest.csv
+/reference_results/error_case_examples.csv
+/reference_results/case_feature_contributions.csv
+/reference_results/case_feature_sums.csv
+/reference_results/feature_contributions.csv.gz
+/reference_results/score_decomposition.csv
+/reference_v2/split_manifest.csv
+/docs/internal/
+
+# Local runtime, archives, credentials and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+outputs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
