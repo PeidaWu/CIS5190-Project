@@ -16,7 +16,7 @@ Accuracy on the course leaderboard (8,000 links):
 ## Files
 
 The data files and the trained weights (`model.pt`) are not in this repository. The data is on Hugging Face:
-<link to the Hugging Face dataset>. Download it into `data/` before running anything.
+https://huggingface.co/datasets/ChrisWu311/cis5190-news-source. Download it into `data/` before running anything.
 
 ```
 data/                     (on Hugging Face, not in this repository)
