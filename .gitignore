@@ -1,0 +1,12 @@
+# The data is on Hugging Face; the trained weights are kept locally.
+/data/
+/svm/model.pt
+/bilstm/model.pt
+/roberta/model.pt
+
+# Outputs of the scripts
+/svm/out/
+/bilstm/out/
+/roberta/out/
+/crawl/raw/
+__pycache__/
