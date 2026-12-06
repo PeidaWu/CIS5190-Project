@@ -1,0 +1,2 @@
+model,examples,accuracy,cpu_inference_seconds,batch_size
+lstm,20107,0.8598498035510022,3.138913300819695,32
