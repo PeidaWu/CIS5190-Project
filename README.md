@@ -2,6 +2,17 @@
 
 CIS 5190 (Fall 2026), Project B. Input: the headline part of an article link. Output: Fox News or NBC News.
 
+## Results
+
+Accuracy on the course leaderboard (8,000 links):
+
+| Folder | Model | Leaderboard accuracy | Time for 8,000 links |
+|---|---|---|---|
+| `roberta/` | DistilRoBERTa, fine-tuned | **0.95325** | 29.2 s |
+| `svm/` | hashed n-grams + linear SVM | 0.94625 | 0.65 s |
+| `bilstm/` | BiLSTM trained from scratch | 0.9445 | 4.8 s |
+| course baseline | small neural network | 0.755 | |
+
 ## Files
 
 The data files and the trained weights (`model.pt`) are not in this repository. The data is on Hugging Face:
