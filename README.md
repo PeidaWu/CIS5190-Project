@@ -4,14 +4,18 @@ CIS 5190 (Fall 2026), Project B. Input: the headline part of an article link. Ou
 
 ## Results
 
-Accuracy on the course leaderboard (8,000 links):
+Accuracy on the course leaderboard (8,000 links). All our models were trained on `scraped_headlines.csv` plus course
+links:
 
 | Folder | Model | Leaderboard accuracy | Time for 8,000 links |
 |---|---|---|---|
 | `roberta/` | DistilRoBERTa, fine-tuned | **0.95325** | 29.2 s |
 | `svm/` | hashed n-grams + linear SVM | 0.94625 | 0.65 s |
-| `bilstm/` | BiLSTM trained from scratch | 0.9445 | 4.8 s |
-| course baseline | small neural network | 0.755 | |
+| `bilstm/` | character CNN + BiLSTM, trained from scratch | 0.9445 | 4.8 s |
+| `baselines/` | BiLSTM over words | 0.91 | |
+| `baselines/` | Transformer encoder | 0.90725 | |
+| `baselines/` | multinomial Naive Bayes | 0.787375 | |
+| course checkpoint | small neural network | 0.755 | |
 
 ## Files
 
@@ -32,14 +36,18 @@ crawl/
                           into data/scraped_headlines.csv, and splits the course links
 
 svm/                      hashed n-grams + linear SVM
-bilstm/                   BiLSTM trained from scratch
+bilstm/                   character CNN + BiLSTM, trained from scratch
 roberta/                  DistilRoBERTa, fine-tuned
   train_*.py              training and packaging script of the model
   model.py                the model as the leaderboard loads it
   preprocess.py           link -> headline (the same file in the three folders)
   model.pt                trained weights (not in this repository; the training script writes them)
 
-baselines/                baseline models (has its own README)
+baselines/                multinomial Naive Bayes, BiLSTM over words, Transformer encoder
+  train_baselines.py      trains, scores and packages the three baselines
+  model.py                the three baselines in one class
+  preprocess.py           link -> headline, the baselines' own version
+
 exploratory/              exploratory analysis: URL slug against listing headline (has its own README)
 ```
 
@@ -49,6 +57,7 @@ exploratory/              exploratory analysis: URL slug against listing headlin
 python svm/train_svm.py --final
 python bilstm/train_bilstm.py --epochs 20
 python roberta/train_roberta.py --model distilroberta-base --labels section --full-ft --lr 4e-5 --epochs 10 --no-refit --quantize off
+python baselines/train_baselines.py --data full
 ```
 
 Each script reads `data/` and writes a new `model.py`, `preprocess.py` and `model.pt` to an `out/` folder inside its
