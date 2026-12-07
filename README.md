@@ -27,6 +27,7 @@ data/                     (on Hugging Face, not in this repository)
   url_train.csv           4,800 links provided by the course
   course.csv              the same links as 4,670 headlines, split into train / dev / test
   scraped_headlines.csv   the dataset we collected: 209,537 headlines (Fox 102,907, NBC 106,630)
+                          (the large dataset; its 109,290 rows with first = 1 are the small dataset)
   panel_2026.csv          312 headlines from 2026, for evaluation only
   chrono_512.csv          512 headlines from 2026-11-26 to 12-02, for evaluation only
 
@@ -57,7 +58,7 @@ exploratory/              exploratory analysis: URL slug against listing headlin
 python svm/train_svm.py --final
 python bilstm/train_bilstm.py --epochs 20
 python roberta/train_roberta.py --model distilroberta-base --labels section --full-ft --lr 4e-5 --epochs 10 --no-refit --quantize off
-python baselines/train_baselines.py --data full
+python baselines/train_baselines.py --data large
 ```
 
 Each script reads `data/` and writes a new `model.py`, `preprocess.py` and `model.pt` to an `out/` folder inside its
