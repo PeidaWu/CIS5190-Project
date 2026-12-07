@@ -8,5 +8,6 @@
 /svm/out/
 /bilstm/out/
 /roberta/out/
+/baselines/out/
 /crawl/raw/
 __pycache__/
