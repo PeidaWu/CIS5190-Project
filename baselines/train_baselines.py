@@ -1,8 +1,8 @@
 """Trains the three baselines (multinomial Naive Bayes, BiLSTM, Transformer encoder) on the data and the split of the
 leaderboard models, and scores them on the course's dev and test headlines.
 
-    python baselines/train_baselines.py --data full       # all scraped headlines (second round of the report)
-    python baselines/train_baselines.py --data listing    # only the listing-page crawl, first = 1 (first round)
+    python baselines/train_baselines.py --data large    # the large dataset: all scraped headlines
+    python baselines/train_baselines.py --data small    # the small dataset: the rows with first = 1 (listing pages)
 
 Training set: the scraped headlines plus the course's train links. Headlines that are also in dev or test stay in
 training, as for the leaderboard models, so accuracy is also given separately for the dev+test headlines that the
@@ -137,7 +137,7 @@ def predicted(model, rows, batch_size):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--data", choices=("full", "listing"), required=True)
+    ap.add_argument("--data", choices=("large", "small"), required=True)
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--batch-size", type=int, default=256)
     ap.add_argument("--seed", type=int, default=519026)
@@ -149,7 +149,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
 
     scraped = read(DATA / "scraped_headlines.csv")
-    if args.data == "listing":
+    if args.data == "small":
         scraped = [r for r in scraped if r["first"] == "1"]
     course = read(DATA / "course.csv")
     known = {r["text"] for r in scraped}
