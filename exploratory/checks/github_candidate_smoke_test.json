@@ -1,8 +1,0 @@
-{
-  "aggregate_figure_regeneration_without_local_data": "PASS",
-  "restore_from_original_zip_sha256": "PASS",
-  "restored_private_files": 10,
-  "git_staged_private_files": 0,
-  "post_restore_verify": "PASS",
-  "scope": "Local test only; no remote repository accessed. No permission check or Mac execution."
-}

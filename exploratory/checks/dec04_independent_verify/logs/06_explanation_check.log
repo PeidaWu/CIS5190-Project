@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "auc_computed_independently_from_ranks": true,
-  "article_score_accounting": true,
-  "feature_score_accounting": true,
-  "all_24_case_decompositions": true,
-  "scope": "Numerical consistency checks, not evidence of causal linguistic effects."
-}
