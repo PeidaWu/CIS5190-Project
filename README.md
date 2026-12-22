@@ -1,8 +1,6 @@
 # Predicting News Sources from Headline URLs
 
-CIS 5190 (Fall 2026), Project B. Team: Muheng Jiang, Peida Wu, Siyun Zhu. Input: the headline part of a Fox News
-or NBC News article link (the slug). Output: the publisher.
-
+CIS 5190 (Fall 2026), Project B. 
 ## Results
 
 Accuracy in percent, as in Table 1 of the report. Every model was trained on the large dataset plus course links.
